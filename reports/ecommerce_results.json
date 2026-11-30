@@ -1,0 +1,159 @@
+{
+  "orders_in_window": 99092,
+  "gmv_total_brl": 15688397,
+  "gmv_jan_2017_brl": 136943,
+  "gmv_peak_month": "2017-11",
+  "gmv_peak_brl": 1173387,
+  "aov_brl": 160.24,
+  "funnel": [
+    {
+      "stage": "Placed",
+      "orders": 99092,
+      "pct_of_placed": 100.0
+    },
+    {
+      "stage": "Payment approved",
+      "orders": 98957,
+      "pct_of_placed": 99.86
+    },
+    {
+      "stage": "Shipped",
+      "orders": 97376,
+      "pct_of_placed": 98.27
+    },
+    {
+      "stage": "Delivered",
+      "orders": 96203,
+      "pct_of_placed": 97.08
+    },
+    {
+      "stage": "Reviewed",
+      "orders": 95568,
+      "pct_of_placed": 96.44
+    },
+    {
+      "stage": "Reviewed 4-5 stars",
+      "orders": 75466,
+      "pct_of_placed": 76.16
+    }
+  ],
+  "pct_customers_ever_repeat": 3.04,
+  "delivery_vs_reviews": [
+    {
+      "delivery_bucket": "1) 10+ days early",
+      "orders": 61270,
+      "avg_review": 4.32,
+      "pct_1_2_star": 8.9,
+      "pct_5_star": 64.0
+    },
+    {
+      "delivery_bucket": "2) 1-9 days early",
+      "orders": 26632,
+      "avg_review": 4.23,
+      "pct_1_2_star": 9.9,
+      "pct_5_star": 59.0
+    },
+    {
+      "delivery_bucket": "3) On the promised day",
+      "orders": 1280,
+      "avg_review": 4.04,
+      "pct_1_2_star": 12.3,
+      "pct_5_star": 50.6
+    },
+    {
+      "delivery_bucket": "4) 1-3 days late",
+      "orders": 1851,
+      "avg_review": 3.29,
+      "pct_1_2_star": 32.2,
+      "pct_5_star": 33.2
+    },
+    {
+      "delivery_bucket": "5) 4-7 days late",
+      "orders": 1748,
+      "avg_review": 2.11,
+      "pct_1_2_star": 67.6,
+      "pct_5_star": 14.1
+    },
+    {
+      "delivery_bucket": "6) 8+ days late",
+      "orders": 2779,
+      "avg_review": 1.7,
+      "pct_1_2_star": 79.2,
+      "pct_5_star": 7.1
+    }
+  ],
+  "late_delivery_model": {
+    "n_orders": 95560,
+    "late_rate_pct": 8.0,
+    "odds_ratio_late": 11.41,
+    "odds_ratio_95ci": [
+      10.81,
+      12.05
+    ],
+    "p_value": 0.0,
+    "pred_bad_review_if_late_pct": 51.8,
+    "pred_bad_review_if_on_time_pct": 9.3
+  },
+  "rfm_segments": [
+    {
+      "segment": "Recent high spenders",
+      "customers": 22798,
+      "pct_customers": 24.1,
+      "revenue_brl": 5971393.0,
+      "pct_revenue": 38.1,
+      "avg_recency_days": 115.0,
+      "avg_orders": 1.0,
+      "avg_spend_brl": 261.93
+    },
+    {
+      "segment": "At-risk high spenders",
+      "customers": 22029,
+      "pct_customers": 23.3,
+      "revenue_brl": 5844833.0,
+      "pct_revenue": 37.3,
+      "avg_recency_days": 365.0,
+      "avg_orders": 1.0,
+      "avg_spend_brl": 265.32
+    },
+    {
+      "segment": "Dormant one-time buyers",
+      "customers": 24021,
+      "pct_customers": 25.4,
+      "revenue_brl": 1534945.0,
+      "pct_revenue": 9.8,
+      "avg_recency_days": 366.0,
+      "avg_orders": 1.0,
+      "avg_spend_brl": 63.9
+    },
+    {
+      "segment": "Recent one-time buyers",
+      "customers": 22981,
+      "pct_customers": 24.3,
+      "revenue_brl": 1450230.0,
+      "pct_revenue": 9.2,
+      "avg_recency_days": 115.0,
+      "avg_orders": 1.0,
+      "avg_spend_brl": 63.11
+    },
+    {
+      "segment": "Loyal repeat buyers",
+      "customers": 1572,
+      "pct_customers": 1.7,
+      "revenue_brl": 494537.0,
+      "pct_revenue": 3.2,
+      "avg_recency_days": 115.0,
+      "avg_orders": 2.15,
+      "avg_spend_brl": 314.59
+    },
+    {
+      "segment": "Lapsed repeat buyers",
+      "customers": 1302,
+      "pct_customers": 1.4,
+      "revenue_brl": 392458.0,
+      "pct_revenue": 2.5,
+      "avg_recency_days": 355.0,
+      "avg_orders": 2.08,
+      "avg_spend_brl": 301.43
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+stage,orders,pct_of_placed,pct_of_previous
+Placed,99092,100.0,
+Payment approved,98957,99.86,99.86
+Shipped,97376,98.27,98.4
+Delivered,96203,97.08,98.8
+Reviewed,95568,96.44,99.34
+Reviewed 4-5 stars,75466,76.16,78.97

@@ -1,0 +1,7 @@
+segment,customers,pct_customers,revenue_brl,pct_revenue,avg_recency_days,avg_orders,avg_spend_brl
+Recent high spenders,22798,24.1,5971393.0,38.1,115.0,1.0,261.93
+At-risk high spenders,22029,23.3,5844833.0,37.3,365.0,1.0,265.32
+Dormant one-time buyers,24021,25.4,1534945.0,9.8,366.0,1.0,63.9
+Recent one-time buyers,22981,24.3,1450230.0,9.2,115.0,1.0,63.11
+Loyal repeat buyers,1572,1.7,494537.0,3.2,115.0,2.15,314.59
+Lapsed repeat buyers,1302,1.4,392458.0,2.5,355.0,2.08,301.43
